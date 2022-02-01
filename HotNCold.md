@@ -1,1 +1,3 @@
-Welcome to the HotNCold Plugin Wiki page. In here you will find every information needed about the plugin, its usage, its features and more. You can start checking the pages on your right if you are looking for someone in particular.
+HotNCold is a Minecraft Plugin that will add a new mechanic to the game: temperature. In doing so it introduces new threats, new bonuses and more to be careful at, in order to survive. As you might imagine, the plugin is suggested for survival gamemodes (Vanilla, Survival) and Roleplays, but, thanks to its incredible configurability, it can be used anywhere. 
+The plugin goes really deep in handling the temperature of a player in each and every scenario, so, in order to keep things simple, every feature has been wrote down in this Wiki, this way the user will be able to use it as they want.
+You can start by looking at the pages on your right.
