@@ -39,7 +39,19 @@ The armors are a big part of this plugin and the player's best friends. Of cours
 </p>
 
 ## Water
+Staying in the water will lower your internal temperature. This effect will happen in every biome, but it will only apply if you are "inside" the block of water (so nearing it will not count).
+
+<p align="center">
+<img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/water.gif" width=640 height=360 alt="Water Preview"/>
+</p>
+
 ## Night
+The hour of the day will affect the ambient and your internal temperature. This translates in higher temperatures during noon and lower temperatures in the night (especially during midnight). Also, do keep in mind that there are some exceptions: as you might know, the desert is famous for being very hot during the day, but also extremely cold during the night (with temperatures that vary between 60°C/140°F and -4°C/25°F).
+
+<p align="center">
+<img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/night.gif" width=640 height=360 alt="Night and desert Preview"/>
+</p>
+
 ## Drink
 ## Eat
 ## Sun
