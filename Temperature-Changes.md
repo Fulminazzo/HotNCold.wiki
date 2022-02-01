@@ -22,8 +22,22 @@ Before continuing, keep in mind that all the following can be **set** in your **
 ## Biome
 While traveling around the world, you will find different biomes with different ambients. These will affect your internal temperature, positively or negatively. For example, the Tundra biome will make you cooler, while the Savanna will make you hotter. Keep in mind that some environment might bring you to death: during certain condition, the default configuration of the desert might bring your internal temperature to over 40°C (104°F) causing excessive sweating and some undesidered effects... (see [Effects](effects) page).
 
+<p align="center">
+<img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/biomes.gif" width=640 height=360 alt="Armors Preview"/>
+</p>
+
 ## World
+If you specify it in the [Configuration File](config), a certain world might take ownership on the biome and keep the temperature above, below or at a certain level. For example, you may want to keep the temperature in the Nether world not below 30 degrees.
+
 ## Armor
+The armors are a big part of this plugin and the player's best friends. Of course wearing an armor will make the player warmer, optimal for frozen environments but bad for deserts, savannas and alike. Wearing an armor will increase your temperature, but it is not guaranteed to keep you safe in extremely cold ambients, so it is advisable to always pay attention to which biome you visit and at what time.
+
+**\[>= 1.16\]** If you are playing in 1.16, there is a special setting for the Netherite Armor: since it is forged with a mineral resisting to lava, the player who wears a complete Netherite Armor will have an internal temperature not higher than 30°C (32°F). 
+
+<p align="center">
+<img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/armors.gif" width=640 height=360 alt="Armors Preview"/>
+</p>
+
 ## Water
 ## Night
 ## Drink
