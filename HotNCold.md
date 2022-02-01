@@ -1,0 +1,1 @@
+Welcome to the HotNCold Plugin Wiki page. In here you will find every information needed about the plugin, its usage, its features and more. You can start checking the pages on your right if you are looking for someone in particular.
