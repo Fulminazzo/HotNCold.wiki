@@ -56,7 +56,7 @@ The hour of the day will affect the ambient and your internal temperature. This 
 Drinking water is also a possibility to not only being hydrated, but also lowering your temperature. However, you need to be careful, since drinking too much really quickly might make you fuzzy and slow you down. Also, since it is very rare to find water in the desert, the plugin offers you the possibility to drink cactuses!
 
 <p align="center">
-<img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/night.gif" width=640 height=360 alt="Night and desert Preview"/>
+<img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/drinking.gif" width=640 height=360 alt="Night and desert Preview"/>
 </p>
 
 ## Eat
@@ -84,7 +84,7 @@ As in real life, standing inside of a building will warm the player. Keep in min
 </p>
 
 ## Blocks
-Many blocks will affect the player's temperature. This depends on two factors: the block itself and its distance from the player. The second is pretty obvious (the nearer the player, the more the block will have effect on her/him). Blocks like fire, lava, torches, glowstone, fireplaces (**>= 1.16**) will warm the player; instead, blocks like ice, packed ice, blue ice (**>= 1.10**) and more will lower the temperature. These effects can stack, meaning that two fireplaces will double the effect on the player. The same goes for the ice, this is why it is crucial to not stand on icebergs (**>= 1.10**) without the proper equipment (a good idea might be a fire or a fireplace to warm you up).
+Many blocks will affect the player's temperature. This depends on two factors: the block itself and its distance from the player. The second is pretty obvious (the nearer the player, the more the block will have effect on her/him). Blocks like fire, lava, torches, glowstone, campfires (**>= 1.16**) will warm the player; instead, blocks like ice, packed ice, blue ice (**>= 1.10**) and more will lower the temperature. These effects can stack, meaning that two campfires will double the effect on the player. The same goes for the ice, this is why it is crucial to not stand on icebergs (**>= 1.10**) without the proper equipment (a good idea might be a fire or a campfire to warm you up).
 
 <p align="center">
 <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/blocks.gif" width=640 height=360 alt="Blocks Preview"/>
