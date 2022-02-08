@@ -29,7 +29,7 @@ This command will reload all the plugin configuration files ([config.yml](https:
 `/restoretemperature` will change your internal temperature to the default one (36°C, 98°F). This effect is only temporary: if you are in a harsh environment (for example, the desert), your temperature will change (rise up) immediately after executing the command.
 
 <p style="align: center">
-    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/restoretemperature.png" alt="RestoreTemperature Preview">
+    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/restoretemperature.gif" alt="RestoreTemperature Preview">
 </p>
 
 ## ToggleTemperature
@@ -43,5 +43,5 @@ This command will only be available if the option `messages.temperature-message`
 This command will only be available if the option `messages.tips` is not an empty string (see [Messages](https://github.com/Fulminazzo/HotNCold/wiki/Configuration#Messages) for more on that). By executing this command, you will disable or enable the visibility of the tips when temperature is changing.
 
 <p style="align: center">
-    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/toggletips.gif" alt="ToggleTips Preview">
+    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/toggletips.png" alt="ToggleTips Preview">
 </p>
