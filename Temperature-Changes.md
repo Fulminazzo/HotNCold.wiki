@@ -71,30 +71,38 @@ When you eat in real life, your body temperature increases since many chemical r
 ## Sun
 Being exposed to the sun will undoubtely make you hotter. While this is a great advantage in frozen environments, it might result in a huge rise of temperature in hotter ambients, bringing you closer to death.
 
+<!--
 <p align="center">
 <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/sun.gif" width=640 height=360 alt="Sun Preview"/>
 </p>
+-->
 
 ## Weather
 The weather also has a big influence on the temperature perceived by the player. During storms and rains, the user will feel colder, while in sunny days, the temperature will rise up.
 
+<!--
 <p align="center">
 <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/weather.gif" width=640 height=360 alt="Weather Preview"/>
 </p>
+-->
 
 ## Building
 As in real life, standing inside of a building will warm the player. Keep in mind though, that while the temperature might rise, being in a closed house (no windows, closed doors, fences or literally anything to let the air flow) will result in a hotter temperature, perfect for frozen environments, but terrible in deserts.
 
+<!--
 <p align="center">
 <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/building.gif" width=640 height=360 alt="Building Preview"/>
 </p>
+-->
 
 ## Blocks
 Many blocks will affect the player's temperature. This depends on two factors: the block itself and its distance from the player. The second is pretty obvious (the nearer the player, the more the block will have effect on her/him). Blocks like fire, lava, torches, glowstone, campfires (**>= 1.16**) will warm the player; instead, blocks like ice, packed ice, blue ice (**>= 1.10**) and more will lower the temperature. These effects can stack, meaning that two campfires will double the effect on the player. The same goes for the ice, this is why it is crucial to not stand on icebergs (**>= 1.10**) without the proper equipment (a good idea might be a fire or a campfire to warm you up).
 
+<!--
 <p align="center">
 <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/blocks.gif" width=640 height=360 alt="Blocks Preview"/>
 </p>
+-->
 
 ## Moving
 Much like in real life, moving will produce heat inside of you, while standing still, after a while, will decrease your body temperature.
