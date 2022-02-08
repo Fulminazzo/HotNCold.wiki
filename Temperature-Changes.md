@@ -55,9 +55,11 @@ The hour of the day will affect the ambient and your internal temperature. This 
 ## Drink
 Drinking water is also a possibility to not only being hydrated, but also lowering your temperature. However, you need to be careful, since drinking too much really quickly might make you fuzzy and slow you down. Also, since it is very rare to find water in the desert, the plugin offers you the possibility to drink cactuses!
 
+<!--
 <p align="center">
-<img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/drinking.gif" width=640 height=360 alt="Night and desert Preview"/>
+<img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/drinking.gif" width=640 height=360 alt="Drinking Preview"/>
 </p>
+-->
 
 ## Eat
 When you eat in real life, your body temperature increases since many chemical reactions take place inside of you. While resulting in a little change, this will also happen in the game, so you have to balance your hunger and your temperature.
