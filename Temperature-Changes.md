@@ -34,9 +34,11 @@ The armors are a big part of this plugin and the player's best friends. Of cours
 
 **\[>= 1.16\]** If you are playing in 1.16, there is a special setting for the Netherite Armor: since it is forged with a mineral resisting to lava, the player who wears a complete Netherite Armor will have an internal temperature not higher than 30°C (32°F). 
 
+<!--
 <p align="center">
 <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/armors.gif" width=640 height=360 alt="Armors Preview"/>
 </p>
+-->
 
 ## Water
 Staying in the water will lower your internal temperature. This effect will happen in every biome, but it will only apply if you are "inside" the block of water (so nearing it will not count).
