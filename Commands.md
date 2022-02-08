@@ -21,7 +21,7 @@ As the name implies, this command will make you invulnerable to temperature chan
 This command will reload all the plugin configuration files ([config.yml](https://github.com/Fulminazzo/HotNCold/wiki/Configuration) and [messages.yml](https://github.com/Fulminazzo/HotNCold/wiki/Messages)). Warning: it may produce strange behaviours so it is highly suggest to NOT use this command on a public server.
 
 <p style="align: center">
-    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/reloadhotncold.png" alt="ReloadHotNCold Preview">
+    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/reloadhc.png" alt="ReloadHotNCold Preview">
 </p>
 
 ## RestoreTemperature
