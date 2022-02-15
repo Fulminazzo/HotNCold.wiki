@@ -144,7 +144,8 @@ Wearing an armor will make you warmer. In this section you can specify how much 
 ```yaml
 armor:
   ...
-  # Every number is a percentage and they are all stackable, meaning that wearing the full diamond armor will result in +17% temperature increase.
+  # Every number is a percentage and they are all stackable, 
+  # meaning that wearing the full diamond armor will result in +17% temperature increase.
   diamond:
     helmet: 4.0
     chestplate: 6.0
@@ -166,12 +167,17 @@ items:
     # The lore that the item should have. You can specify "[]" for none.
     lore:
     - &bCustom lore for Thermometer
-    # The material of the item. You can check https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html for the latest items in the latest version.
-    # If you are playing in an older version, you might need to lookup for the correct name online.
+    # The material of the item. You can check 
+    # https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html 
+    # for the latest items in the latest version.
+    # If you are playing in an older version, 
+    # you might need to lookup for the correct name online.
     material: GLASS_BOTTLE
-    # This changes how the item look in game. In Minecraft 1.9 and below, this is the durability.
+    # This changes how the item look in game. In Minecraft 1.9 and below, 
+    # this is the durability.
     byte: 0
-    # The craftings sections defines how the item could be obtained from a crafting table.
+    # The craftings sections defines how the item 
+    # could be obtained from a crafting table.
     # There are two types of crafting.
     craftings:
       # The following is a shaped crafting, meaning that the position of the items in the crafting to matter.
