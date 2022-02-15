@@ -17,15 +17,15 @@ Welcome to the Configuration Page of HotNCold. In here you will find any informa
 | [not-moving-percentage](#not-moving-percentage) |
 | [lava-percentage](#lava-percentage) |
 | [fire-percentage](#fire-percentage) |
-| [fireplace-percentage](#fireplace-percentage) |
+| [*fireplace-percentage](#fireplace-percentage) |
 | [torch-percentage](#torch-percentage) |
 | [glowstone-percentage](#glowstone-percentage) |
-| [soul-fire-percentage](#soul-fire-percentage) |
-| [soul-fireplace-percentage](#soul-fireplace-percentage) |
-| [soul-torch-percentage](#soul-torch-percentage) |
+| [*soul-fire-percentage](#soul-fire-percentage) |
+| [*soul-fireplace-percentage](#soul-fireplace-percentage) |
+| [*soul-torch-percentage](#soul-torch-percentage) |
 | [ice-percentage](#ice-percentage) |
 | [fire-resistance-max-temperature](#fire-resistance-max-temperature) |
-| [netherite-armor-max-temperature](#netherite-armor-max-temperature) |
+| [*netherite-armor-max-temperature](#netherite-armor-max-temperature) |
 | [default-max-temperature](#default-max-temperature) |
 | [default-min-temperature](#default-min-temperature) |
 | [default-middle-altitude](#default-middle-altitude) |
@@ -40,7 +40,8 @@ Welcome to the Configuration Page of HotNCold. In here you will find any informa
 | [thermometer-durability](#thermometer-durability) |
 | [worlds](#worlds) |
 | [messages](#messages) |
- 
+The ones marked with "*" will not be available in every version.
+
 ## temperature-scale
 The temperature scale defines what scale should be used by the plugin. The default one is Celsius (C) but Fahrenheit (F) and Kelvin (K) are also available. Also, all of these are free to use with their corresponding [placeholders](#Placeholders).
 
