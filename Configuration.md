@@ -1,4 +1,4 @@
-Welcome to the Configuration Page of HotNCold. In here you will find any information and tips regarding the plugin's features and how it should work in game. It is higly advised to read carefully every section to better understand how the plugin uses these values and how you should set them.
+Welcome to the Configuration Page of HotNCold. In here you will find any information and tips regarding the plugin's features and how it should work in game. It is higly advised to read carefully every section to better understand how the plugin uses these values and how you should set them. Also, do keep in mind that, unless it is specified, all the numeric values will work as percentages. So if the player should have a temperature of 20°C and he is near the water (which by default has an effect of -10%), the player will feel 18°C as external temperature.
 
 | Sections |
 | -------- |
@@ -140,18 +140,113 @@ Like [freezing-damage](#freezing-damage), staying in extremely hot environments 
 
 
 ## armor
-
+Wearing an armor will make you warmer. In this section you can specify how much the temperature should increase for every piece worn. Keep in mind that `netherite` and `turtle` armors will not be available in every version.
+```yaml
+armor:
+  ...
+  # Every number is a percentage and they are all stackable, meaning that wearing the full diamond armor will result in +17% temperature increase.
+  diamond:
+    helmet: 4.0
+    chestplate: 6.0
+    leggings: 4.0
+    boots: 3.0
+```
 
 ## biomes
-
+The [biomes](#biomes) section is probably one if not the most important section of the plugin. In here you can specify the temperature of every biome in the game (even the **custom** ones). Do keep in mind that because of the changes of Minecraft, many biomes are available in one version, while in another there will be replacements for them. However, if you see that one biome is not listed for your Minecraft version, you can issue the problem on this GitHub. Also, check the [CrossCompatibility](https://github.com/Fulminazzo/HotNCold/wiki/CrossCompatibility) for more on the subject.
 
 ## items
-
+This sections defines the behaviour of the custom items in game. There are only two items at the moment: the **thermometer** and the **thermometer-charged**, more on that in [Thermometer](https://github.com/Fulminazzo/HotNCold/wiki/Thermometer). Here's the default configuration, to better understand the idea:
+```yaml
+items:
+  # The name of the custom item. Do not change.
+  thermometer:
+    # The title that the item should appear as in game.
+    title: "&fThermometer"
+    # The lore that the item should have. You can specify "[]" for none.
+    lore:
+    - &bCustom lore for Thermometer
+    # The material of the item. You can check https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html for the latest items in the latest version.
+    # If you are playing in an older version, you might need to lookup for the correct name online.
+    material: GLASS_BOTTLE
+    # This changes how the item look in game. In Minecraft 1.9 and below, this is the durability.
+    byte: 0
+    # The craftings sections defines how the item could be obtained from a crafting table.
+    # There are two types of crafting.
+    craftings:
+      # The following is a shaped crafting, meaning that the position of the items in the crafting to matter.
+      # The numbers 0-8 specify the slots in the crafting and what the corresponding items should be. If you set "null", no item will be required.
+      # Also, keep the sections numbered (1:, 2:...)
+      1:
+        0: GLASS
+        1: LAVA_BUCKET
+        2: GLASS
+        3: null
+        4: GLASS
+        5: null
+        6: null
+        7: null
+        8: null
+      # The following is a shapeless crafting, meaning that every item can be set in any position of the crafting table. 
+      # The main difference between the shapeless and the shaped crafting for this config.yml, as you can see, is that the first is ordered by letters, while the second is ordered by numbers.
+      2:
+        a: GLASS
+        b: LAVA_BUCKET
+        c: GLASS
+```
 
 ## thermometer-durability
-
+Specifies how many uses the thermometer should have. If you set it to 0, the thermometer will be infinite.
 
 ## worlds
+The worlds section defines what the maximum, minimum, default temperature and temperature and the middle altitude of a world should be. However, by setting these values, you may override the temperatures of the biomes. Here's an example:
 
+```yaml
+worlds:
+  overworld:
+    default-temperature: 20.0
+    max-temperature: 60.0
+    min-temperature: -40.0
+    middle-altitude: 70.0
+    # While the other values will behaviour as explained in previous sections, the temperature value overrides the biomes ones.
+    # This means that if the temperature is set to 20°C, then that will be the only temperature the player will ever experience.
+    temperature: 20.0
+```
 
 ## messages
+The [messages](#messages) section specifies how the plugin should warn the user of temperature changes and more. There are five possible values which are self explanatory: `CHAT`, `TITLE`, `ACTION_BAR`, `BOSS_BAR` and `""` to disable.
+
+#### warning
+The warning messages will kick in when the user is reaching hazard environments such as the desert or frozen lakes. 
+
+<p style="align: center">
+    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/warning.png" alt="Warning Preview">
+</p>
+
+#### debug
+The debug messages are very similar to the tips, but they are only shown for certain biomes.
+
+<p style="align: center">
+    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/debug.png" alt="Debug Preview">
+</p>
+
+#### temperature
+Tells the player when they are changing levels of temperature. There is a total of nine levels: `Freezing`, `Extreme Cold`, `Cold`, `Cool`, `Pleasant`, `Warm`, `Hot`, `Very Hot` and `Burning`.
+
+<p style="align: center">
+    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/temperature.png" alt="Temperature Preview">
+</p>
+
+#### temperature-message
+This messages shows informations about the player current internal and/or external temperature. It can be set in the [Messages file](https://github.com/Fulminazzo/HotNCold/wiki/Messages) and it can be toggled using the command [/toggletemperature](https://github.com/Fulminazzo/HotNCold/wiki/Commands#ToggleTemperature).
+
+<p style="align: center">
+    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/temperature-message.png" alt="Temperature Message Preview">
+</p>
+
+#### tips
+The tips are messages that tell the player how secure or unsafe the biome they are in is. They can be set in the [Messages file](https://github.com/Fulminazzo/HotNCold/wiki/Messages) and they can be toggled using the command [/toggletips](https://github.com/Fulminazzo/HotNCold/wiki/Commands#ToggleTips).
+
+<p style="align: center">
+    <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/tips.png" alt="Tips Preview">
+</p>
