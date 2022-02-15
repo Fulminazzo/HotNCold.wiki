@@ -1,7 +1,7 @@
 ### Every move you make in the world, every path you take, every little change will affect your journey.
 You have to pay attention because being exposed for too long in a harsh environment might result in your death. In here you will find all the possible causes that will freeze you or warm you.
 
-Before continuing, keep in mind that all the following can be **set** in your **config.yml** file (see [Configuration](configuration?) page for more).
+Before continuing, keep in mind that all the following can be **set** in your **config.yml** file (see [Configuration](https://github.com/Fulminazzo/HotNCold/wiki/Configuration) page for more).
 
 | Temperature changes|
 | ----------------------- |
@@ -27,7 +27,7 @@ While traveling around the world, you will find different biomes with different 
 </p>
 
 ## World
-If you specify it in the [Configuration File](config), a certain world might take ownership on the biome and keep the temperature above, below or at a certain level. For example, you may want to keep the temperature in the Nether world not below 30 degrees.
+If you specify it in the [Configuration File](https://github.com/Fulminazzo/HotNCold/wiki/Configuration), a certain world might take ownership on the biome and keep the temperature above, below or at a certain level. For example, you may want to keep the temperature in the Nether world not below 30 degrees.
 
 ## Armor
 The armors are a big part of this plugin and the player's best friends. Of course wearing an armor will make the player warmer, optimal for frozen environments but bad for deserts, savannas and alike. Wearing an armor will increase your temperature, but it is not guaranteed to keep you safe in extremely cold ambients, so it is advisable to always pay attention to which biome you visit and at what time.
