@@ -40,6 +40,7 @@ Welcome to the Configuration Page of HotNCold. In here you will find any informa
 | [thermometer-durability](#thermometer-durability) |
 | [worlds](#worlds) |
 | [messages](#messages) |
+
 The ones marked with "*" will not be available in every version.
 
 ## temperature-scale
