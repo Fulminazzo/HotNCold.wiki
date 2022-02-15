@@ -232,34 +232,34 @@ The [messages](#messages) section specifies how the plugin should warn the user 
 #### warning
 The warning messages will kick in when the user is reaching hazard environments such as the desert or frozen lakes. 
 
-<p style="align: center">
+<p align="center">
     <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/warning.png" alt="Warning Preview">
 </p>
 
 #### debug
 The debug messages are very similar to the tips, but they are only shown for certain biomes.
 
-<p style="align: center">
+<p align="center">
     <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/debug.png" alt="Debug Preview">
 </p>
 
 #### temperature
 Tells the player when they are changing levels of temperature. There is a total of nine levels: `Freezing`, `Extreme Cold`, `Cold`, `Cool`, `Pleasant`, `Warm`, `Hot`, `Very Hot` and `Burning`.
 
-<p style="align: center">
+<p align="center">
     <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/temperature.png" alt="Temperature Preview">
 </p>
 
 #### temperature-message
 This messages shows informations about the player current internal and/or external temperature. It can be set in the [Messages file](https://github.com/Fulminazzo/HotNCold/wiki/Messages) and it can be toggled using the command [/toggletemperature](https://github.com/Fulminazzo/HotNCold/wiki/Commands#ToggleTemperature).
 
-<p style="align: center">
+<p align="center">
     <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/temperature-message.png" alt="Temperature Message Preview">
 </p>
 
 #### tips
 The tips are messages that tell the player how secure or unsafe the biome they are in is. They can be set in the [Messages file](https://github.com/Fulminazzo/HotNCold/wiki/Messages) and they can be toggled using the command [/toggletips](https://github.com/Fulminazzo/HotNCold/wiki/Commands#ToggleTips).
 
-<p style="align: center">
+<p align="center">
     <img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/png/tips.png" alt="Tips Preview">
 </p>
