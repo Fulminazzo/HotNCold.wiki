@@ -99,7 +99,3 @@ Much like in real life, moving will produce heat inside of you, while standing s
 
 ## Altitude
 The altitude takes a crucial part in changing the temperature. If your Y value is close to 0, you will experience higher temperatures. The higher the value, the lower the temperatures. However, it is important to know that at around 400 Y, the player reaches the thermosphere, in which temperatures will rise really high despite of the time of the day or the biome, and they will eventually decrease as the player reaches the space.
-
-<p align="center">
-<img src="https://github.com/Fulminazzo/HotNCold/blob/main/images/gif/altitude.gif" width=640 height=360 alt="Altitude Preview"/>
-</p>
