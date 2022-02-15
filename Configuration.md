@@ -180,8 +180,10 @@ items:
     # could be obtained from a crafting table.
     # There are two types of crafting.
     craftings:
-      # The following is a shaped crafting, meaning that the position of the items in the crafting to matter.
-      # The numbers 0-8 specify the slots in the crafting and what the corresponding items should be. If you set "null", no item will be required.
+      # The following is a shaped crafting, meaning that 
+      # the position of the items in the crafting do matter.
+      # The numbers 0-8 specify the slots in the crafting and what 
+      # the corresponding items should be. If you set "null", no item will be required.
       # Also, keep the sections numbered (1:, 2:...)
       1:
         0: GLASS
@@ -193,8 +195,11 @@ items:
         6: null
         7: null
         8: null
-      # The following is a shapeless crafting, meaning that every item can be set in any position of the crafting table. 
-      # The main difference between the shapeless and the shaped crafting for this config.yml, as you can see, is that the first is ordered by letters, while the second is ordered by numbers.
+      # The following is a shapeless crafting, meaning that 
+      # every item can be set in any position of the crafting table. 
+      # The main difference between the shapeless and the shaped crafting 
+      # for this config.yml, as you can see, is that the first is ordered by letters, 
+      # while the second is ordered by numbers.
       2:
         a: GLASS
         b: LAVA_BUCKET
@@ -214,8 +219,10 @@ worlds:
     max-temperature: 60.0
     min-temperature: -40.0
     middle-altitude: 70.0
-    # While the other values will behaviour as explained in previous sections, the temperature value overrides the biomes ones.
-    # This means that if the temperature is set to 20°C, then that will be the only temperature the player will ever experience.
+    # While the other values will behaviour as explained in previous sections, 
+    # the temperature value overrides the biomes ones.
+    # This means that if the temperature is set to 20°C, 
+    # then that will be the only temperature the player will ever experience.
     temperature: 20.0
 ```
 
